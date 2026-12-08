@@ -50,6 +50,33 @@ h3{font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;font-size:40p
 .dvnum{font-family:'DM Mono',monospace;font-size:32px;letter-spacing:.3em;text-transform:uppercase;color:#E8C87A;margin:0 0 24px}
 .dvrow{display:flex;gap:32px;margin-top:40px}.dvi{flex:1;border-top:3px solid #B87333;padding-top:20px}
 .dvk{font-family:'DM Mono',monospace;font-size:24px;color:#A8A8B4;text-transform:uppercase;margin:0 0 8px}.dvv{font-size:30px;color:#F0F0F4;margin:0}
+
+/* === impacto v2 === */
+.bg{animation:kb 18s ease-out both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+h2{font-size:96px;line-height:1;margin-bottom:48px}
+.eyebrow{font-size:26px}
+.lbl{font-size:30px;line-height:1.4}
+.card p{font-size:32px}
+.dark .kpi{background:rgba(20,20,22,.82);backdrop-filter:blur(6px)}
+.row3,.row4{position:absolute;left:0;width:1920px;top:330px;height:640px;gap:6px}
+.row3 img,.row4 img{min-width:0;width:auto;height:640px;transition:transform .6s}
+.row3 img:hover,.row4 img:hover{transform:scale(1.03)}
+.steps{gap:0}.step{padding:48px 36px;border-top:6px solid #B87333;background:linear-gradient(180deg,#1A1A1E,#0F0F12)}
+.step+.step{border-left:1px solid #2A2A30}
+.step .sn{font-family:'Barlow Condensed',Arial,sans-serif;font-weight:900;font-size:140px;line-height:.9;color:#B87333;opacity:.9}
+.step h3{font-size:48px;color:#F0F0F4}.step p{font-size:30px}
+.dvv{font-size:34px}
+.big3{display:flex;gap:0;margin-top:24px}
+.big3>div{flex:1;padding:0 48px 0 0}
+.big3>div+div{border-left:2px solid rgba(184,115,51,.6);padding-left:48px}
+.bn{font-family:'Barlow Condensed',Arial,sans-serif;font-weight:900;font-size:240px;line-height:.85;color:#E8C87A;margin:0;letter-spacing:-.01em}
+.bn small{font-size:80px;color:#D4956A;margin-left:8px}
+.bt{font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;font-size:56px;text-transform:uppercase;color:#F0F0F4;margin:12px 0 8px}
+.bd{font-size:28px;color:#BDBDC8;margin:0;line-height:1.4}
+section:has(.row3) h2,section:has(.row4) h2{font-size:84px;white-space:nowrap}
+.light h2{font-size:84px}
+.cover-rule{width:220px;height:8px;background:#B87333;margin:0 0 28px}
 </style></head><body><div class="wrap">
 <div class="frame"><section id="cover" class="dark" data-transition="fade">
 <img class="bg" src="assets/5937ce569fa8cfc3372e5e01f1443c5a.jpg" alt="Vista aérea Proyecto Añelo">
@@ -61,13 +88,17 @@ h3{font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;font-size:40p
 
 
 </section></div><div class="frame"><section id="contexto" class="dark">
-<p class="eyebrow">Contexto · Vaca Muerta 2026–2030</p>
-<h2>La demanda habitacional corre más rápido que la obra tradicional</h2>
-<div class="kpis">
-<div class="kpi"><p class="num" style="font-size:72px;font-weight:700;font-style:normal;line-height:1.05;letter-spacing:2.2px;text-transform:uppercase">+12.000</p><p class="lbl">unidades habitacionales en déficit proyectado al 2030 en la cuenca neuquina</p></div>
-<div class="kpi"><p class="num" style="font-size:72px;font-weight:700;font-style:normal;line-height:1.05;letter-spacing:2.2px;text-transform:uppercase">Llave en mano</p><p class="lbl">lista para habitar: todos los electrodomésticos, muebles, colchones, ropa de cama y artefactos incluidos</p></div>
-<div class="kpi"><p class="num" style="font-size:72px;font-weight:700;font-style:normal;line-height:1.05;letter-spacing:2.2px;text-transform:uppercase">A medida</p><p class="lbl">formato del módulo según cada proyecto</p></div>
-</div><div class="foot"><span>MODU | PRECISION SYSTEMS</span><span>modu.systems</span><span>02</span></div></section></div><div class="frame"><section id="propuesta" class="light">
+<img class="bg" src="assets/737b3002e8f7f8ae2a3b5f1d00abce97.jpg" alt="">
+<div class="veil" style="background:linear-gradient(180deg,rgba(10,10,12,.72),rgba(10,10,12,.94) 60%)"></div>
+<div style="position:relative">
+<p class="eyebrow">Proyecto Añelo · Vaca Muerta</p>
+<h2 style="width:1500px">Vivienda propia para el polo operativo de Vaca Muerta</h2>
+<div class="big3">
+<div><p class="bn">81</p><p class="bt">Viviendas</p><p class="bd">Unidades de 55 m², 2 dormitorios y 2 baños en suite.</p></div>
+<div><p class="bn">Abril</p><p class="bt">Entrega</p><p class="bd">Obra iniciada: terreno, bases y servicios en curso.</p></div>
+<div><p class="bn">100<small>%</small></p><p class="bt">Llave en mano</p><p class="bd">Muebles, electrodomésticos, colchones y ropa de cama incluidos.</p></div>
+</div></div>
+<div class="foot"><span>MODU | PRECISION SYSTEMS</span><span>modu.systems</span><span>02</span></div></section></div><div class="frame"><section id="propuesta" class="light">
 <p class="eyebrow">Qué es MODU</p>
 <h2>No vendemos viviendas. Proveemos infraestructura certificada.</h2>
 <div class="cols3">
@@ -77,9 +108,9 @@ h3{font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;font-size:40p
 </div>
 <p class="note" style="margin-top:40px"><b style="color:#8A4F1F">M-Lock:</b> sistema de conexión mecánica de MODU. Los módulos llegan de fábrica con uniones preparadas y en obra se encastran y atornillan entre sí, sin soldar ni cortar. Resultado: montaje rápido, uniones precisas y módulos que se pueden ampliar o reubicar.</p><div class="foot"><span>MODU | PRECISION SYSTEMS</span><span>modu.systems</span><span>03</span></div></section></div><div class="frame"><section id="div_anelo" class="dark" data-transition="fade">
 <img class="bg" src="assets/5937ce569fa8cfc3372e5e01f1443c5a.jpg" alt="">
-<div class="veil" style="background:rgba(10,10,12,.88)"></div>
+<div class="veil" style="background:linear-gradient(0deg,rgba(10,10,12,.95),rgba(10,10,12,.35))"></div>
 <div class="covtxt" style="top:200px;width:1664px"><p class="dvnum">Proyecto 01</p>
-<h1 style="font-size:140px">MODU<br><span class="cu">Añelo</span></h1>
+<h1 style="font-size:190px">MODU<br><span class="cu">Añelo</span></h1>
 <p class="tag">En marcha · obra iniciada</p>
 <div class="dvrow"><div class="dvi"><p class="dvk">Ubicación</p><p class="dvv">Sobre la barda, Añelo, Neuquén<br>Lote B · Manzana 284</p></div><div class="dvi"><p class="dvk">Estado</p><p class="dvv">Conexión de servicios en curso; luego, montaje de las casas</p></div><div class="dvi"><p class="dvk">Escala</p><p class="dvv">81 viviendas</p></div><div class="dvi"><p class="dvk">Destino</p><p class="dvv">Vivienda para operarios O&amp;G</p></div></div></div></section></div><div class="frame"><section id="anelo_mapa" class="dark">
 <img src="assets/bfbd96fb205f4c4d2aa5c69d7834f4fe.jpg" alt="Mapa ilustrado de Añelo con la ubicación del proyecto MODU sobre la barda, junto a Ruta 17" style="position:absolute;left:0;top:0;width:1920px;height:777px;object-fit:cover">
@@ -88,9 +119,9 @@ h3{font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;font-size:40p
 <p class="note dk" style="margin:0">Lote B, Manzana 284 · NC 06 25 067 4955 0000 · Entre Buenos Aires, Marcelo T. de Alvear, Santa Fe y Av. Guillermo Brown. Sobre la barda, junto a Ruta 17. Mapa ilustrativo, no a escala; puntos de referencia aproximados.</p></div></section>
 </div><div class="frame"><section id="anelo_hoy" class="dark" data-transition="fade">
 <img class="bg" src="assets/aeb970bde2bfe8a45b3db900f60a9227.jpg" alt="">
-<div class="veil" style="background:rgba(10,10,12,.78)"></div>
+<div class="veil" style="background:linear-gradient(90deg,rgba(10,10,12,.92),rgba(10,10,12,.2))"></div>
 <div class="covtxt" style="top:300px;width:1664px"><p class="dvnum">MODU Añelo · 01</p>
-<h1 style="font-size:150px">Hoy,<br><span class="cu">en obra.</span></h1>
+<h1 style="font-size:210px">Hoy,<br><span class="cu">en obra.</span></h1>
 <p class="tag tag2">Fotos y video reales · oct 2026</p><p class="lead">Terreno nivelado, cerco perimetral y bases de apoyo listas. Conexión de servicios en curso; luego, montaje de las casas.</p></div></section></div><div class="frame"><section id="anelo_obra" class="dark">
 <p class="eyebrow">MODU Añelo · Hoy · Fotos reales de obra · oct 2026</p><h2>Ya en el terreno: bases y servicios</h2>
 <div class="row3"><img src="assets/aeb970bde2bfe8a45b3db900f60a9227.jpg" alt="Bases de hormigón alineadas para el apoyo de los módulos"><img src="assets/737b3002e8f7f8ae2a3b5f1d00abce97.jpg" alt="Terreno nivelado con cerco perimetral y movimiento de camiones"><img src="assets/9adbad5787b38fb5201ee5ce25d5673e.jpg" alt="Operarios trabajando en las bases de apoyo"></div>
@@ -102,16 +133,16 @@ h3{font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;font-size:40p
 <ul style="font-size:30px;line-height:1.6;color:#D8D8E0;padding-left:32px;margin:0"><li>Bases de hormigón alineadas para los módulos</li><li>Cerco perimetral y obrador instalados</li><li>Movimiento de suelo y logística en marcha</li><li>Próximo paso: servicios y montaje</li></ul>
 <p class="note dk">Video real de obra · 29 de octubre de 2026</p></div>
 <div class="foot"><span>MODU | PRECISION SYSTEMS</span><span>modu.systems</span><span>MODU Añelo · Hoy en obra</span></div></section></div><div class="frame"><section id="anelo_futuro" class="dark" data-transition="fade">
-<img class="bg" src="assets/5937ce569fa8cfc3372e5e01f1443c5a.jpg" alt="">
-<div class="veil" style="background:rgba(10,10,12,.78)"></div>
+<img class="bg" src="assets/84c8d65b5d9635ff340c629120cec4f3.jpg" alt="">
+<div class="veil" style="background:linear-gradient(90deg,rgba(10,10,12,.92),rgba(10,10,12,.2))"></div>
 <div class="covtxt" style="top:300px;width:1664px"><p class="dvnum">MODU Añelo · 02</p>
-<h1 style="font-size:150px">Así va<br><span class="cu">a quedar.</span></h1>
+<h1 style="font-size:210px">Así va<br><span class="cu">a quedar.</span></h1>
 <p class="tag">Renders del proyecto</p><p class="lead">Imágenes ilustrativas del conjunto terminado: exteriores, interiores y unidad tipo.</p></div></section></div><div class="frame"><section id="anelo_ext" class="dark">
-<p class="eyebrow">MODU Añelo · Así va a quedar · Exterior</p><h2>Calles internas, acceso controlado y estacionamiento</h2>
+<p class="eyebrow">MODU Añelo · Así va a quedar · Exterior</p><h2>Calles internas y acceso controlado</h2>
 <div class="row3"><img src="assets/84c8d65b5d9635ff340c629120cec4f3.jpg" alt="Calle interna entre bloques, render"><img src="assets/94aa02165d8328f1f9b759851c575ae3.jpg" alt="Portón de acceso Casas Añelo, render"><img src="assets/ad57ae0b01d4312dd32752f070d69759.jpg" alt="Frente de bloque con escalera, render"></div><div class="foot"><span>MODU | PRECISION SYSTEMS</span><span>modu.systems</span><span>MODU Añelo · Así va a quedar (renders)</span></div></section></div><div class="frame"><section id="anelo_int" class="dark">
-<p class="eyebrow">MODU Añelo · Así va a quedar · Interior</p><h2>Unidad tipo: dormitorio, estar-cocina y baño</h2>
+<p class="eyebrow">MODU Añelo · Así va a quedar · Interior</p><h2>Unidad tipo: dormitorio, estar y baño</h2>
 <div class="row3"><img src="assets/296f11345b3b9c371666f7260fb1cbe2.jpg" alt="Dormitorio con placard, render"><img src="assets/f0b885cf5da68f8226c51a7bbc8b96f5.jpg" alt="Estar con cocina integrada, render"><img src="assets/5c122ac84b886bb7bb0cecdc1dd8aa33.jpg" alt="Baño con ducha, render"></div>
-<p class="note dk">Imágenes ilustrativas del proyecto. Terminaciones finales sujetas a especificación.</p><div class="foot"><span style="transform:translate(0, 29px)">MODU | PRECISION SYSTEMS</span><span style="transform:translate(0, 29px)">modu.systems</span><span>MODU Añelo · Así va a quedar (renders)</span></div></section></div><div class="frame"><section id="anelo_plano" class="light">
+<div class="foot"><span>Imágenes ilustrativas · terminaciones sujetas a especificación</span><span>MODU Añelo · Así va a quedar (renders)</span></div></section></div><div class="frame"><section id="anelo_plano" class="light">
 <p class="eyebrow">MODU Añelo · Así va a quedar · Planta unidad tipo</p><h2>Unidad 55 m²: 2 dormitorios, 2 baños</h2>
 <div class="pl2"><img src="assets/5e7d72f95d09ad7fbc6d09970a1cf465.png" alt="Planta de la unidad tipo de 55 m² de MODU Añelo con 2 dormitorios, 2 baños y estar comedor cocina compartido" style="width:1040px;height:577px;object-fit:contain;background:#FBFBF8">
 <div class="pltxt"><h3>Unidad tipo · 55 m²</h3><p>2 dormitorios de 9,3 m², cada uno con su baño en suite de 4,9 m².</p>
@@ -131,9 +162,9 @@ h3{font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;font-size:40p
 <tr><td>Equipamiento</td><td>Electrodomésticos, muebles, colchones, ropa de cama y artefactos incluidos</td></tr>
 <tr><td>Exterior</td><td>Escaleras metálicas, pasarelas con baranda, acceso controlado y estacionamiento</td></tr></table><div class="foot"><span>MODU | PRECISION SYSTEMS</span><span>modu.systems</span><span>MODU Añelo · Así va a quedar (renders)</span></div></section></div><div class="frame"><section id="div_pde" class="dark" data-transition="fade">
 <img class="bg" src="assets/2a133b0915e9660d9af2b6b32f81a4ea.jpg" alt="">
-<div class="veil" style="background:rgba(10,10,12,.88)"></div>
+<div class="veil" style="background:linear-gradient(0deg,rgba(10,10,12,.95),rgba(10,10,12,.35))"></div>
 <div class="covtxt" style="top:200px;width:1664px"><p class="dvnum">Proyecto 02</p>
-<h1 style="font-size:140px">MODU<br><span class="cu">Punta del Este</span></h1>
+<h1 style="font-size:190px">MODU<br><span class="cu">Punta del Este</span></h1>
 <p class="tag tag2">Obra terminada · fotos reales</p>
 <div class="dvrow"><div class="dvi"><p class="dvk">Ubicación</p><p class="dvv">Maldonado, Uruguay</p></div><div class="dvi"><p class="dvk">Estado</p><p class="dvv">Construido y entregado</p></div><div class="dvi"><p class="dvk">Escala</p><p class="dvv">2 plantas · 3 unidades</p></div><div class="dvi"><p class="dvk">Destino</p><p class="dvv">Vivienda residencial</p></div></div></div></section></div><div class="frame"><section id="pde" class="dark" data-transition="fade">
 <img class="bg" src="assets/2a133b0915e9660d9af2b6b32f81a4ea.jpg" alt="Módica House, Punta del Este: fachada terminada">
